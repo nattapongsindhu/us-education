@@ -16,7 +16,7 @@ Four HTML files and one stylesheet: three content pages, plus a root page that r
 
 - **Terms** run 2027 Winter, Spring, Summer and Fall, then 2028 Winter and Spring. 2028 Summer and Fall are left out because they have no courses.
 - **Tabs** are plain anchor links; the selected term is shown with CSS `:target`, so the page works without JavaScript.
-- **Columns** are `Course`, `Title`, `Units`, `Offered` and `Prerequisite`.
+- **Columns** are `Course`, `Title`, `Units` and `Offered` on the CSULA page, plus `Prerequisite` on the LACC page.
 - **Total Units 49.0.** The red italics mark courses taken from the source plan's highlighted rows.
 - Responsive: tables become stacked, labelled rows under 760 px. Dark mode follows the OS setting.
 
