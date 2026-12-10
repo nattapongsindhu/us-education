@@ -44,14 +44,14 @@ The header brand is **USEducation**, and the brand link points to `lacc-cyber.ht
 
 ## Current state
 
-- All ten pages use the **USEducation** header brand and the same ten-tab navigation in the order above.
+- All ten tabbed pages use the **USEducation** header brand and the same ten-tab navigation in the order above.
 - Every plan page is hand-written HTML with one stylesheet. There is no framework, build step, or tracking, and no JavaScript in the plan pages. The only script on the site is the one-line hash-preserving redirect in the legacy `asu-pilot.html` page.
 - Term tabs are plain anchor links; the selected term is shown with CSS `:target`, so the site works without JavaScript.
 - Tables become stacked, labelled cards under 760 px. Dark mode follows the OS setting.
 - `index.html` redirects to `lacc-ee.html`, so the site root opens the LACC(EE) plan.
 - The CSULA Aviation page starts at Fall 2027 and covers only upper-division years 3-4; lower-division coursework is not shown.
 - The CSULA(CIS) header summary was merged into one line: Cybersecurity option, 2027 Fall to 2029 Spring, 60.0 listed units, lower-division core assumed transferred.
-- `about.html` covers all nine plans with their term ranges and units, and its title, meta description, and footer now use the USEducation name.
+- `about.html` covers all nine plans with their term ranges and units, and its title and meta description use the site name.
 - All nine plan-page footers now use the USEducation name.
 
 ## Caveats
@@ -78,6 +78,7 @@ This is a planning aid, not an official transfer or degree audit.
 | `omscs.html` | Georgia Tech OMSCS sample sequence, Machine Learning specialization |
 | `oms-cyber.html` | Georgia Tech OMS Cybersecurity sample sequence, Information Security track |
 | `oms-analytics.html` | Georgia Tech OMS Analytics sample sequence, Analytical Tools track |
+| `asu-pilot.html` | Legacy fixed-destination redirect to `csula-aviation.html` |
 | `about.html` | What the site is, data source, and disclaimer |
 | `assets/style.css` | All styling, including the mobile card layout |
 | `index.html` | Root redirect to `lacc-ee.html` |
@@ -86,7 +87,7 @@ This is a planning aid, not an official transfer or degree audit.
 
 ## Data
 
-Course codes, titles, units, offered terms, and prerequisites are transcribed from plans and catalog material supplied by the project owner. The CSULA Aviation page cites the CSULA Aviation Administration curriculum (Fall 2025), CSULA course descriptions, the Aviation semester roadmap, and ASSIST articulation for LACC and GCC to CSULA Aviation. The Georgia Tech pages cite the OMSCS degree requirements and Machine Learning specialization pages, the OMSCS current course list, the OMS Cybersecurity curriculum, and the OMS Analytics curriculum. The site is static and does not update itself.
+Course codes, titles, units, offered terms, and prerequisites are transcribed from plans and catalog material supplied by the project owner. The CSULA Aviation page cites the CSULA Aviation Administration curriculum (Fall 2025), CSULA course descriptions, the Aviation semester roadmap, and ASSIST articulation for LACC and GCC to CSULA Aviation. The Georgia Tech pages use the [OMSCS degree requirements](https://omscs.gatech.edu/degree-requirements), the [Machine Learning specialization](https://omscs.gatech.edu/specialization-machine-learning), the [OMSCS current course list](https://omscs.gatech.edu/current-courses), the [OMS Cybersecurity curriculum](https://pe.gatech.edu/degrees/cybersecurity/curriculum), and the [OMS Analytics curriculum](https://pe.gatech.edu/degrees/analytics/curriculum). The site is static and does not update itself.
 
 ## Run locally
 
