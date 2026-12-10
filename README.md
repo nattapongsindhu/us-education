@@ -12,7 +12,7 @@ A minimal, black-and-white course plan for the **A.S. in Engineering at Los Ange
 
 ## What it is
 
-Three static pages of hand-written HTML and a single stylesheet. No framework, no bundler, no JavaScript, no tracking. Black on white, hairline rules, one typeface.
+Four HTML files and one stylesheet: three content pages, plus a root page that redirects to `lacc.html`. No framework, no bundler, no JavaScript, no tracking. Black on white, hairline rules, one typeface.
 
 - **Terms** run 2027 Winter, Spring, Summer and Fall, then 2028 Winter and Spring. 2028 Summer and Fall are left out because they have no courses.
 - **Tabs** are plain anchor links; the selected term is shown with CSS `:target`, so the page works without JavaScript.
