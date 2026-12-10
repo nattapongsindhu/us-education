@@ -1,6 +1,6 @@
 # US Education
 
-A static, black-and-white course-plan site for Los Angeles City College (LACC), Glendale Community College (GCC), and California State University, Los Angeles (CSULA).
+A static, black-and-white course-plan site for Los Angeles City College (LACC), Glendale Community College (GCC), California State University, Los Angeles (CSULA), and the Georgia Tech online master's programs (OMSCS, OMS Cybersecurity, OMS Analytics).
 
 **Live site:** https://nattapongsindhu.github.io/us-education/
 
@@ -22,7 +22,10 @@ The header brand is **USEducation**, and the brand link points to `lacc-cyber.ht
 | 4 | CSULA(CIS) | `csula-cis.html` |
 | 5 | LACC(EE) | `lacc-ee.html` |
 | 6 | CSULA(EE) | `csula-ee.html` |
-| 7 | About | `about.html` |
+| 7 | OMSCS | `omscs.html` |
+| 8 | OMS(Cyber) | `oms-cyber.html` |
+| 9 | OMS(Analytics) | `oms-analytics.html` |
+| 10 | About | `about.html` |
 
 ## Pages
 
@@ -34,19 +37,22 @@ The header brand is **USEducation**, and the brand link points to `lacc-cyber.ht
 | `csula-cis.html` | B.S. in Computer Information Systems, Cybersecurity option, CSULA | 2027 Fall to 2029 Spring | 20 | 60.0 listed | Four-term upper-division plan; lower-division core assumed transferred |
 | `lacc-ee.html` | A.S. in Engineering, LACC(EE) | 2027 Winter to 2028 Spring | 12 | 49.0 | Six-term plan and the site's default page |
 | `csula-ee.html` | B.S. in Electrical Engineering, CSULA(EE) | 2028 Fall to 2030 Spring, junior and senior year | 21 | 59.0 | Four-term transfer plan |
-| `about.html` | Site description and disclaimer | n/a | n/a | n/a | Lists all six plans with links, the design and data notes, and the transfer disclaimer |
+| `omscs.html` | M.S. in Computer Science, Georgia Tech (OMSCS) | 2027 Fall to 2029 Summer, Machine Learning specialization | 10 | 30.0 | Six-term sample sequence |
+| `oms-cyber.html` | M.S. in Cybersecurity, Georgia Tech (OMS Cybersecurity) | 2027 Fall to 2029 Summer, Information Security track | 10 | 32.0 | Six-term sample sequence |
+| `oms-analytics.html` | M.S. in Analytics, Georgia Tech (OMS Analytics) | 2027 Fall to 2029 Fall, Analytical Tools track | 11 | 36.0 | Seven-term sample sequence |
+| `about.html` | Site description and disclaimer | n/a | n/a | n/a | Lists all nine plans with links, the design and data notes, and the transfer disclaimer |
 
 ## Current state
 
-- All seven pages use the **USEducation** header brand and the same seven-tab navigation in the order above.
+- All ten pages use the **USEducation** header brand and the same ten-tab navigation in the order above.
 - Every plan page is hand-written HTML with one stylesheet. There is no framework, build step, or tracking, and no JavaScript in the plan pages. The only script on the site is the one-line hash-preserving redirect in the legacy `asu-pilot.html` page.
 - Term tabs are plain anchor links; the selected term is shown with CSS `:target`, so the site works without JavaScript.
 - Tables become stacked, labelled cards under 760 px. Dark mode follows the OS setting.
 - `index.html` redirects to `lacc-ee.html`, so the site root opens the LACC(EE) plan.
 - The CSULA Aviation page starts at Fall 2027 and covers only upper-division years 3-4; lower-division coursework is not shown.
 - The CSULA(CIS) header summary was merged into one line: Cybersecurity option, 2027 Fall to 2029 Spring, 60.0 listed units, lower-division core assumed transferred.
-- `about.html` covers all six plans with their term ranges and units, and its title, meta description, and footer now use the USEducation name.
-- All six plan-page footers now use the USEducation name.
+- `about.html` covers all nine plans with their term ranges and units, and its title, meta description, and footer now use the USEducation name.
+- All nine plan-page footers now use the USEducation name.
 
 ## Caveats
 
@@ -56,6 +62,7 @@ This is a planning aid, not an official transfer or degree audit.
 - The CSULA Aviation plan lists 60.0 upper-division units toward a 120-unit degree. The ASSIST links on the page are general articulation references, not a personal evaluation.
 - The Aviation concentration/elective choice and future term offerings still need departmental confirmation. Winter/Summer availability, online delivery, and Fall/Spring-only offerings have not been verified for 2027-2029.
 - The CSULA(CIS) plan assumes the lower-division core has transferred. The page does not itemize that block credit, so the accepted amount must be confirmed with CSULA.
+- The three Georgia Tech pages are sample sequences built from the official OMSCS and Georgia Tech Professional Education curricula. They do not claim that a course is offered in the shown term; online offerings vary, summer terms offer a subset, and practicum registration is permit-only.
 - Prerequisites, GE certification, transfer credit, and remaining requirements must be confirmed with the receiving institution before relying on any schedule.
 
 ## Files
@@ -68,6 +75,9 @@ This is a planning aid, not an official transfer or degree audit.
 | `csula-cis.html` | CSULA Computer Information Systems (Cybersecurity option) plan |
 | `lacc-ee.html` | LACC(EE) Engineering plan and default page |
 | `csula-ee.html` | CSULA(EE) Electrical Engineering transfer plan |
+| `omscs.html` | Georgia Tech OMSCS sample sequence, Machine Learning specialization |
+| `oms-cyber.html` | Georgia Tech OMS Cybersecurity sample sequence, Information Security track |
+| `oms-analytics.html` | Georgia Tech OMS Analytics sample sequence, Analytical Tools track |
 | `about.html` | What the site is, data source, and disclaimer |
 | `assets/style.css` | All styling, including the mobile card layout |
 | `index.html` | Root redirect to `lacc-ee.html` |
@@ -76,7 +86,7 @@ This is a planning aid, not an official transfer or degree audit.
 
 ## Data
 
-Course codes, titles, units, offered terms, and prerequisites are transcribed from plans and catalog material supplied by the project owner. The CSULA Aviation page cites the CSULA Aviation Administration curriculum (Fall 2025), CSULA course descriptions, the Aviation semester roadmap, and ASSIST articulation for LACC and GCC to CSULA Aviation. The site is static and does not update itself.
+Course codes, titles, units, offered terms, and prerequisites are transcribed from plans and catalog material supplied by the project owner. The CSULA Aviation page cites the CSULA Aviation Administration curriculum (Fall 2025), CSULA course descriptions, the Aviation semester roadmap, and ASSIST articulation for LACC and GCC to CSULA Aviation. The Georgia Tech pages cite the OMSCS degree requirements and Machine Learning specialization pages, the OMSCS current course list, the OMS Cybersecurity curriculum, and the OMS Analytics curriculum. The site is static and does not update itself.
 
 ## Run locally
 

@@ -53,10 +53,12 @@ a:hover { text-decoration: none; }
 
 .site-header nav {
   display: flex;
-  gap: 22px;
-  font-size: 13px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px 18px;
+  font-size: 12px;
   text-transform: uppercase;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.11em;
 }
 .site-header nav a { text-decoration: none; color: var(--muted); padding-bottom: 2px; border-bottom: 1px solid transparent; }
 .site-header nav a:hover { color: var(--ink); }
@@ -84,6 +86,7 @@ main { max-width: 1080px; margin: 0 auto; }
 }
 
 .intro-meta { margin: 0; color: var(--muted); font-size: 14px; }
+.intro-meta + .intro-meta { margin-top: 6px; font-size: 12px; }
 
 /* term tabs */
 .term-tabs {
@@ -147,7 +150,26 @@ body:has(#t-asu-2028-spring:target) .term-tabs a[href="#t-asu-2028-spring"],
 body:has(#t-asu-2028-fall:target) .term-tabs a[href="#t-asu-2028-fall"],
 body:has(#t-asu-2029-spring:target) .term-tabs a[href="#t-asu-2029-spring"],
 body:has(#t-asu-2029-fall:target) .term-tabs a[href="#t-asu-2029-fall"],
-body:has(#t-asu-2030-spring:target) .term-tabs a[href="#t-asu-2030-spring"] {
+body:has(#t-asu-2030-spring:target) .term-tabs a[href="#t-asu-2030-spring"],
+body:has(#t-omscs-2027-fall:target) .term-tabs a[href="#t-omscs-2027-fall"],
+body:has(#t-omscs-2028-spring:target) .term-tabs a[href="#t-omscs-2028-spring"],
+body:has(#t-omscs-2028-summer:target) .term-tabs a[href="#t-omscs-2028-summer"],
+body:has(#t-omscs-2028-fall:target) .term-tabs a[href="#t-omscs-2028-fall"],
+body:has(#t-omscs-2029-spring:target) .term-tabs a[href="#t-omscs-2029-spring"],
+body:has(#t-omscs-2029-summer:target) .term-tabs a[href="#t-omscs-2029-summer"],
+body:has(#t-omcy-2027-fall:target) .term-tabs a[href="#t-omcy-2027-fall"],
+body:has(#t-omcy-2028-spring:target) .term-tabs a[href="#t-omcy-2028-spring"],
+body:has(#t-omcy-2028-summer:target) .term-tabs a[href="#t-omcy-2028-summer"],
+body:has(#t-omcy-2028-fall:target) .term-tabs a[href="#t-omcy-2028-fall"],
+body:has(#t-omcy-2029-spring:target) .term-tabs a[href="#t-omcy-2029-spring"],
+body:has(#t-omcy-2029-summer:target) .term-tabs a[href="#t-omcy-2029-summer"],
+body:has(#t-oman-2027-fall:target) .term-tabs a[href="#t-oman-2027-fall"],
+body:has(#t-oman-2028-spring:target) .term-tabs a[href="#t-oman-2028-spring"],
+body:has(#t-oman-2028-summer:target) .term-tabs a[href="#t-oman-2028-summer"],
+body:has(#t-oman-2028-fall:target) .term-tabs a[href="#t-oman-2028-fall"],
+body:has(#t-oman-2029-spring:target) .term-tabs a[href="#t-oman-2029-spring"],
+body:has(#t-oman-2029-summer:target) .term-tabs a[href="#t-oman-2029-summer"],
+body:has(#t-oman-2029-fall:target) .term-tabs a[href="#t-oman-2029-fall"] {
   color: var(--ink);
   border-bottom-color: var(--ink);
 }
