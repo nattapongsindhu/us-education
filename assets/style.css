@@ -131,7 +131,15 @@ body:has(#t-lc-2027-spring:target) .term-tabs a[href="#t-lc-2027-spring"],
 body:has(#t-ci-2027-fall:target) .term-tabs a[href="#t-ci-2027-fall"],
 body:has(#t-ci-2028-spring:target) .term-tabs a[href="#t-ci-2028-spring"],
 body:has(#t-ci-2028-fall:target) .term-tabs a[href="#t-ci-2028-fall"],
-body:has(#t-ci-2029-spring:target) .term-tabs a[href="#t-ci-2029-spring"] {
+body:has(#t-ci-2029-spring:target) .term-tabs a[href="#t-ci-2029-spring"],
+body:has(#t-gcc-2019-fall:target) .term-tabs a[href="#t-gcc-2019-fall"],
+body:has(#t-gcc-2020-winter:target) .term-tabs a[href="#t-gcc-2020-winter"],
+body:has(#t-gcc-2020-spring:target) .term-tabs a[href="#t-gcc-2020-spring"],
+body:has(#t-gcc-2020-fall:target) .term-tabs a[href="#t-gcc-2020-fall"],
+body:has(#t-gcc-2021-winter:target) .term-tabs a[href="#t-gcc-2021-winter"],
+body:has(#t-gcc-2021-spring:target) .term-tabs a[href="#t-gcc-2021-spring"],
+body:has(#t-gcc-2021-fall:target) .term-tabs a[href="#t-gcc-2021-fall"],
+body:has(#t-gcc-2026-spring:target) .term-tabs a[href="#t-gcc-2026-spring"] {
   color: var(--ink);
   border-bottom-color: var(--ink);
 }
