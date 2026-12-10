@@ -86,7 +86,6 @@ main { max-width: 1080px; margin: 0 auto; }
 }
 
 .intro-meta { margin: 0; color: var(--muted); font-size: 14px; }
-.intro-meta + .intro-meta { margin-top: 6px; font-size: 12px; }
 
 /* term tabs */
 .term-tabs {
