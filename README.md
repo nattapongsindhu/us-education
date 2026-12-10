@@ -1,64 +1,71 @@
-# BS Engineering
+# USEducation
 
-A minimal, black-and-white course plan for the **A.S. in Engineering at Los Angeles City College**, 2027 Winter through 2028 Spring, Total Units 49.0, plus the **B.S. in Electrical Engineering at CSULA** for junior and senior year, Total Units 59.0.
+A static, black-and-white course-plan site for several college programs: Los Angeles City College (LACC), Glendale Community College (GCC), California State University, Los Angeles (CSULA), and Arizona State University (ASU).
 
-**Live site:** https://nattapongsindhu.github.io/bs-engineering/
+**Live site:** https://nattapongsindhu.github.io/us-education/
 
-![HTML](https://img.shields.io/badge/HTML-100%25-000000?style=flat-square)
-![CSS](https://img.shields.io/badge/CSS-100%25-000000?style=flat-square)
+![HTML](https://img.shields.io/badge/HTML-handwritten-000000?style=flat-square)
+![CSS](https://img.shields.io/badge/CSS-one%20stylesheet-000000?style=flat-square)
 ![No JavaScript](https://img.shields.io/badge/JavaScript-0%25-000000?style=flat-square)
 ![No build step](https://img.shields.io/badge/build-none-000000?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-000000?style=flat-square)
 
-## What it is
+## Tabs
 
-Four HTML files and one stylesheet: three content pages, plus a root page that redirects to `lacc.html`. No framework, no bundler, no JavaScript, no tracking. Black on white, hairline rules, one typeface.
+The header brand is **USEducation**. The navigation order is:
 
-- **Terms** run 2027 Winter, Spring, Summer and Fall, then 2028 Winter and Spring. 2028 Summer and Fall are left out because they have no courses.
-- **Tabs** are plain anchor links; the selected term is shown with CSS `:target`, so the page works without JavaScript.
-- **Columns** are `Course`, `Title`, `Units` and `Offered` on the CSULA page, plus `Prerequisite` on the LACC page.
-- **Total Units 49.0.** The red italics mark courses taken from the source plan's highlighted rows.
-- Responsive: tables become stacked, labelled rows under 760 px. Dark mode follows the OS setting.
-
-## LACC
-
-| Term | Courses |
-| --- | --- |
-| 2027 Winter | CS 116 |
-| 2027 Spring | MATH 261, EGD TEK 101 |
-| 2027 Summer | CHEM 101 |
-| 2027 Fall | MATH 262, PHYSICS 101, MATH 275, ENG GEN 131 |
-| 2028 Winter | MATH 270 |
-| 2028 Spring | MATH 263, PHYSICS 102, ENG ELC 220 |
-
-Total Units 49.0 across twelve courses.
-
-## CSULA
-
-`csula.html` carries the junior and senior year of the **B.S. in Electrical Engineering at California State University, Los Angeles**, from the CSULA transfer roadmap.
-
-| Term | Courses | Units |
+| # | Tab | File |
 | --- | --- | --- |
-| 2028 Fall | CE/EE/ME 3000, EE 3020, EE 3810, EE 3450, EE 3300, EE 3001 | 16.0 |
-| 2029 Spring | ENGR 3010, EE 3030, EE 3200, EE 3700, EE 3600 | 15.0 |
-| 2029 Fall | EE 4xxx, EE 4961, EE 3040, EE 4xxx, EE 3050 | 15.0 |
-| 2030 Spring | EE 4xxx, EE 4962, EE 4xxx, EE 4xxx, EE Spec Lab | 13.0 |
+| 1 | GCC(Pilot) | `gcc-pilot.html` |
+| 2 | ASU(Pilot) | `asu-pilot.html` |
+| 3 | LACC(Cyber) | `lacc-cyber.html` |
+| 4 | CSULA(CIS) | `csula-cis.html` |
+| 5 | LACC(EE) | `lacc.html` |
+| 6 | CSULA(EE) | `csula.html` |
+| 7 | About | `about.html` |
 
-Total Units 59.0 across four terms. The roadmap lists no prerequisites, so that column is left out there.
+## Pages
+
+| Page | Program | Coverage | Units | Current state |
+| --- | --- | --- | --- | --- |
+| `gcc-pilot.html` | A.S. in Pilot Training, Glendale Community College | 2019 Fall to 2026 Spring course history | 88.5 | Completed coursework history, not a future plan |
+| `asu-pilot.html` | B.S. in Professional Flight, Arizona State University | 2027 Fall to 2030 Spring, six terms | 66.0 listed | Remaining-plan draft with transfer review notes; not an official ASU audit |
+| `lacc-cyber.html` | A.S. in Cybersecurity, Los Angeles City College | 2026 Winter to 2027 Spring | 63.0 | Six-term plan |
+| `csula-cis.html` | B.S. in Computer Information Systems, Cybersecurity option, CSULA | 2027 Fall to 2029 Spring | 60.0 | Four-term upper-division plan; lower-division core assumed transferred |
+| `lacc.html` | A.S. in Engineering, Los Angeles City College | 2027 Winter to 2028 Spring | 49.0 | Six-term plan; also the site's default page |
+| `csula.html` | B.S. in Electrical Engineering, CSULA | 2028 Fall to 2030 Spring, junior and senior year | 59.0 | Four-term transfer plan |
+| `about.html` | Site description and disclaimer | n/a | n/a | Still uses legacy "BS Engineering" wording and describes only the LACC and CSULA plans |
+
+## Current state
+
+- The site brand in the header of all six plan pages is **USEducation**. Some page titles and footers still contain the older "BS Engineering" label.
+- Every page is hand-written HTML with one stylesheet. There is no framework, build step, JavaScript, or tracking.
+- Term tabs are plain anchor links; the selected term is shown with CSS `:target`, so the site works without JavaScript.
+- Tables become stacked, labelled cards under 760 px. Dark mode follows the OS setting.
+- `index.html` redirects to `lacc.html`, so the site root opens the LACC Engineering plan.
+- `asu-pilot.html` is a planning draft. Its 66.0 units are listed ASU requirement units, not an official remaining-credit total or degree audit. Transfer credit, GE completion, prerequisites, and specific equivalencies still require ASU evaluation.
+- A proposed conversion of the ASU(Pilot) tab into an SJSU(Pilot) plan was cancelled before any site files were changed. There is no SJSU page or SJSU course data in this repository.
+- `about.html` has not been updated for the full seven-tab site or the current unit totals.
 
 ## Files
 
 | File | Purpose |
 | --- | --- |
-| `lacc.html` | The LACC plan: six term tabs and course tables |
-| `csula.html` | The four CSULA term tabs and course tables |
-| `about.html` | What the plan is, data source and disclaimer |
+| `gcc-pilot.html` | GCC Pilot Training course history |
+| `asu-pilot.html` | ASU Professional Flight remaining plan and transfer notes |
+| `lacc-cyber.html` | LACC Cybersecurity plan |
+| `csula-cis.html` | CSULA Computer Information Systems (Cybersecurity option) plan |
+| `lacc.html` | LACC Engineering plan and default page |
+| `csula.html` | CSULA Electrical Engineering transfer plan |
+| `about.html` | What the site is, data source, and disclaimer |
 | `assets/style.css` | All styling, including the mobile card layout |
-| `index.html` | Root redirect to `lacc.html`, so the site URL keeps working |
+| `index.html` | Root redirect to `lacc.html` |
+| `LICENSE` | MIT license |
+| `.nojekyll` | Tells GitHub Pages to serve the files as-is |
 
 ## Data
 
-Course codes, titles, units, offered terms and prerequisites are transcribed from the 2027–2028 engineering plan supplied by the project owner, and the CSULA page from the CSULA transfer roadmap for 2022–2023. The site is static and does not update itself.
+Course codes, titles, units, offered terms, and prerequisites are transcribed from plans and catalog material supplied by the project owner. The ASU page also carries notes from an ASU checksheet and the MyPath2ASU transfer guide; those notes mark what is confirmed, what needs evaluation, and what is unverified. The site is static and does not update itself.
 
 ## Run locally
 
@@ -70,7 +77,7 @@ python -m http.server 8000
 
 ## Disclaimer
 
-Unofficial planning aid. Not affiliated with Los Angeles City College. Confirm courses, units and prerequisites with the college before enrolling.
+Unofficial planning aid. Not affiliated with any of the colleges or universities listed. Confirm courses, units, transfer credit, and prerequisites with the institution before enrolling.
 
 ## License
 
