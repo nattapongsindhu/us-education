@@ -141,7 +141,11 @@ body:has(#t-gcc-2021-spring:target) .term-tabs a[href="#t-gcc-2021-spring"],
 body:has(#t-gcc-2021-fall:target) .term-tabs a[href="#t-gcc-2021-fall"],
 body:has(#t-gcc-2026-spring:target) .term-tabs a[href="#t-gcc-2026-spring"],
 body:has(#t-gcc-2027-spring:target) .term-tabs a[href="#t-gcc-2027-spring"],
-body:has(#t-gcc-2027-fall:target) .term-tabs a[href="#t-gcc-2027-fall"] {
+body:has(#t-gcc-2027-fall:target) .term-tabs a[href="#t-gcc-2027-fall"],
+body:has(#t-asu-core:target) .term-tabs a[href="#t-asu-core"],
+body:has(#t-asu-flight:target) .term-tabs a[href="#t-asu-flight"],
+body:has(#t-asu-math:target) .term-tabs a[href="#t-asu-math"],
+body:has(#t-asu-first-year:target) .term-tabs a[href="#t-asu-first-year"] {
   color: var(--ink);
   border-bottom-color: var(--ink);
 }
