@@ -6,7 +6,7 @@ A static, black-and-white course-plan site for Los Angeles City College (LACC), 
 
 ![HTML](https://img.shields.io/badge/HTML-handwritten-000000?style=flat-square)
 ![CSS](https://img.shields.io/badge/CSS-one%20stylesheet-000000?style=flat-square)
-![No JavaScript](https://img.shields.io/badge/JavaScript-0%25-000000?style=flat-square)
+![No JavaScript in plan pages](https://img.shields.io/badge/JavaScript-0%25%20in%20plan%20pages-000000?style=flat-square)
 ![No build step](https://img.shields.io/badge/build-none-000000?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-000000?style=flat-square)
 
@@ -39,14 +39,14 @@ The header brand is **USEducation**, and the brand link points to `lacc-cyber.ht
 ## Current state
 
 - All seven pages use the **USEducation** header brand and the same seven-tab navigation in the order above.
-- Every plan page is hand-written HTML with one stylesheet. There is no framework, build step, JavaScript, or tracking.
+- Every plan page is hand-written HTML with one stylesheet. There is no framework, build step, or tracking, and no JavaScript in the plan pages. The only script on the site is the one-line hash-preserving redirect in the legacy `asu-pilot.html` page.
 - Term tabs are plain anchor links; the selected term is shown with CSS `:target`, so the site works without JavaScript.
 - Tables become stacked, labelled cards under 760 px. Dark mode follows the OS setting.
 - `index.html` redirects to `lacc-ee.html`, so the site root opens the LACC(EE) plan.
 - The CSULA Aviation page starts at Fall 2027 and covers only upper-division years 3-4; lower-division coursework is not shown.
 - The CSULA(CIS) header summary was merged into one line: Cybersecurity option, 2027 Fall to 2029 Spring, 60.0 listed units, lower-division core assumed transferred.
 - `about.html` covers all six plans with their term ranges and units, and its title, meta description, and footer now use the USEducation name.
-- Five of the six plan-page footers still contain the older "BS Engineering" label; the CSULA Aviation footer uses USEducation.
+- All six plan-page footers now use the USEducation name.
 
 ## Caveats
 
