@@ -12,7 +12,7 @@ A static, black-and-white course-plan site for Los Angeles City College (LACC), 
 
 ## Tabs
 
-The header brand is **USEducation**, and the brand link points to `lacc-ee.html`. The current navigation order is:
+The header brand is **USEducation**, and the brand link points to `lacc-cyber.html#t-lc-2026-fall`. The current navigation order is:
 
 | # | Tab | File |
 | --- | --- | --- |
