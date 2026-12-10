@@ -1,4 +1,4 @@
-# USEducation
+# US Education
 
 A static, black-and-white course-plan site for several college programs: Los Angeles City College (LACC), Glendale Community College (GCC), California State University, Los Angeles (CSULA), and Arizona State University (ASU).
 
