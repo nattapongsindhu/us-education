@@ -50,10 +50,11 @@ Total Units 59.0 across four terms. The roadmap lists no prerequisites, so that 
 
 | File | Purpose |
 | --- | --- |
-| `index.html` | The six term tabs and course tables |
+| `lacc.html` | The LACC plan: six term tabs and course tables |
 | `csula.html` | The four CSULA term tabs and course tables |
 | `about.html` | What the plan is, data source and disclaimer |
 | `assets/style.css` | All styling, including the mobile card layout |
+| `index.html` | Root redirect to `lacc.html`, so the site URL keeps working |
 
 ## Data
 
@@ -61,7 +62,7 @@ Course codes, titles, units, offered terms and prerequisites are transcribed fro
 
 ## Run locally
 
-Open `index.html` in a browser, or serve the folder:
+Open `lacc.html` in a browser, or serve the folder:
 
 ```sh
 python -m http.server 8000
