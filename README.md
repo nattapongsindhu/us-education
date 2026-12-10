@@ -29,7 +29,7 @@ The header brand is **USEducation**. The navigation order is:
 | Page | Program | Coverage | Units | Current state |
 | --- | --- | --- | --- | --- |
 | `gcc-pilot.html` | A.S. in Pilot Training, Glendale Community College | 2019 Fall to 2026 Spring course history | 88.5 | Completed coursework history, not a future plan |
-| `asu-pilot.html` | B.S. in Professional Flight, Arizona State University | 2027 Fall to 2030 Spring, six terms | 66.0 listed | Remaining-plan draft with transfer review notes; not an official ASU audit |
+| `asu-pilot.html` | B.S. in Professional Flight, Arizona State University | 2027 Fall to 2030 Spring, six terms | 66.0 listed | Remaining-plan draft; not an official ASU audit |
 | `lacc-cyber.html` | A.S. in Cybersecurity, Los Angeles City College | 2026 Winter to 2027 Spring | 63.0 | Six-term plan |
 | `csula-cis.html` | B.S. in Computer Information Systems, Cybersecurity option, CSULA | 2027 Fall to 2029 Spring | 60.0 | Four-term upper-division plan; lower-division core assumed transferred |
 | `lacc.html` | A.S. in Engineering, Los Angeles City College | 2027 Winter to 2028 Spring | 49.0 | Six-term plan; also the site's default page |
@@ -44,6 +44,7 @@ The header brand is **USEducation**. The navigation order is:
 - Tables become stacked, labelled cards under 760 px. Dark mode follows the OS setting.
 - `index.html` redirects to `lacc.html`, so the site root opens the LACC Engineering plan.
 - `asu-pilot.html` is a planning draft. Its 66.0 units are listed ASU requirement units, not an official remaining-credit total or degree audit. Transfer credit, GE completion, prerequisites, and specific equivalencies still require ASU evaluation.
+- A local, unpublished draft adds transfer-review annotations and a MyPath2ASU transfer-guide link to `asu-pilot.html`. Those annotations are not on the live site and are not part of the committed page.
 - A proposed conversion of the ASU(Pilot) tab into an SJSU(Pilot) plan was cancelled before any site files were changed. There is no SJSU page or SJSU course data in this repository.
 - `about.html` has not been updated for the full seven-tab site or the current unit totals.
 
@@ -65,7 +66,7 @@ The header brand is **USEducation**. The navigation order is:
 
 ## Data
 
-Course codes, titles, units, offered terms, and prerequisites are transcribed from plans and catalog material supplied by the project owner. The ASU page also carries notes from an ASU checksheet and the MyPath2ASU transfer guide; those notes mark what is confirmed, what needs evaluation, and what is unverified. The site is static and does not update itself.
+Course codes, titles, units, offered terms, and prerequisites are transcribed from plans and catalog material supplied by the project owner. The ASU plan was checked against an ASU checksheet and the MyPath2ASU transfer guide; its remaining uncertainties still require ASU evaluation. The site is static and does not update itself.
 
 ## Run locally
 
