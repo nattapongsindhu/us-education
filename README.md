@@ -1,6 +1,6 @@
 # BS Engineering
 
-A minimal, black-and-white course plan for the **A.S. in Engineering at Los Angeles City College**, 2027 Winter through 2028 Fall. Total Units 49.0.
+A minimal, black-and-white course plan for the **A.S. in Engineering at Los Angeles City College**, 2027 Winter through 2028 Spring. Total Units 49.0.
 
 **Live site:** https://nattapongsindhu.github.io/bs-engineering/
 
@@ -14,7 +14,7 @@ A minimal, black-and-white course plan for the **A.S. in Engineering at Los Ange
 
 Two static pages of hand-written HTML and a single stylesheet. No framework, no bundler, no JavaScript, no tracking. Black on white, hairline rules, one typeface.
 
-- **Terms** run 2027 Winter, Spring, Summer and Fall, then 2028 Winter, Spring and Fall. 2028 Summer is left out because it has no courses.
+- **Terms** run 2027 Winter, Spring, Summer and Fall, then 2028 Winter and Spring. 2028 Summer and Fall are left out because they have no courses.
 - **Tabs** are plain anchor links; the selected term is shown with CSS `:target`, so the page works without JavaScript.
 - **Columns** are `Course`, `Title`, `Units`, `Offered` and `Prerequisite`.
 - **Total Units 49.0.** The red italics mark courses taken from the source plan's highlighted rows.
@@ -27,10 +27,9 @@ Two static pages of hand-written HTML and a single stylesheet. No framework, no 
 | 2027 Winter | CS 116 |
 | 2027 Spring | MATH 261, EGD TEK 101 |
 | 2027 Summer | CHEM 101 |
-| 2027 Fall | MATH 262, PHYSICS 101, MATH 275 |
+| 2027 Fall | MATH 262, PHYSICS 101, MATH 275, ENG GEN 131 |
 | 2028 Winter | MATH 270 |
 | 2028 Spring | MATH 263, PHYSICS 102, ENG ELC 220 |
-| 2028 Fall | ENG GEN 131 |
 
 Total Units 49.0 across twelve courses.
 
@@ -38,7 +37,7 @@ Total Units 49.0 across twelve courses.
 
 | File | Purpose |
 | --- | --- |
-| `index.html` | The seven term tabs and course tables |
+| `index.html` | The six term tabs and course tables |
 | `about.html` | What the plan is, data source and disclaimer |
 | `assets/style.css` | All styling, including the mobile card layout |
 
