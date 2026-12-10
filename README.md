@@ -14,11 +14,25 @@ A minimal, black-and-white course plan for the **A.S. in Engineering at Los Ange
 
 Two static pages of hand-written HTML and a single stylesheet. No framework, no bundler, no JavaScript, no tracking. Black on white, hairline rules, one typeface.
 
-- **Terms** run 2027 Winter, Spring, Summer and Fall, then 2028 Winter, Spring and Fall.
+- **Terms** run 2027 Winter, Spring, Summer and Fall, then 2028 Winter, Spring and Fall. 2028 Summer is left out because it has no courses.
 - **Tabs** are plain anchor links; the selected term is shown with CSS `:target`, so the page works without JavaScript.
 - **Columns** are `Course`, `Title`, `Units`, `Offered` and `Prerequisite`.
-- **Total Units 49.0.** The two 2028 Fall courses are red italics, matching the source plan.
+- **Total Units 49.0.** The red italics mark courses taken from the source plan's highlighted rows.
 - Responsive: tables become stacked, labelled rows under 760 px. Dark mode follows the OS setting.
+
+## Plan
+
+| Term | Courses |
+| --- | --- |
+| 2027 Winter | CS 116 |
+| 2027 Spring | MATH 261, EGD TEK 101 |
+| 2027 Summer | CHEM 101 |
+| 2027 Fall | MATH 262, PHYSICS 101, MATH 275 |
+| 2028 Winter | MATH 270 |
+| 2028 Spring | MATH 263, PHYSICS 102, ENG ELC 220 |
+| 2028 Fall | ENG GEN 131 |
+
+Total Units 49.0 across twelve courses.
 
 ## Files
 
