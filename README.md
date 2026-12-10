@@ -12,7 +12,7 @@ A static, black-and-white course-plan site for Los Angeles City College (LACC), 
 
 ## Tabs
 
-The header brand is **USEducation**, and the brand link points to `lacc.html`. The current navigation order is:
+The header brand is **USEducation**, and the brand link points to `lacc-ee.html`. The current navigation order is:
 
 | # | Tab | File |
 | --- | --- | --- |
@@ -20,32 +20,32 @@ The header brand is **USEducation**, and the brand link points to `lacc.html`. T
 | 2 | CSULA(AVIATION) | `csula-aviation.html` |
 | 3 | LACC(Cyber) | `lacc-cyber.html` |
 | 4 | CSULA(CIS) | `csula-cis.html` |
-| 5 | LACC(EE) | `lacc.html` |
-| 6 | CSULA(EE) | `csula.html` |
+| 5 | LACC(EE) | `lacc-ee.html` |
+| 6 | CSULA(EE) | `csula-ee.html` |
 | 7 | About | `about.html` |
 
 ## Pages
 
 | Page | Program | Coverage | Rows | Units | Current role |
 | --- | --- | --- | --- | --- | --- |
-| `gcc-pilot.html` | A.S. in Pilot Training, Glendale Community College | 2019 Fall to 2026 Spring | 22 | 88.5 | Course history, not a future plan |
+| `gcc-pilot.html` | A.S. in Pilot Training, Glendale Community College | 2019 Fall to 2027 Fall | 21 | 75.5 | Course history, not a future plan |
 | `csula-aviation.html` | B.S. in Aviation Administration, CSULA | 2027 Fall to 2029 Spring, upper-division years 3-4 only | 20 | 60.0 listed | Four-term upper-division plan with core, concentration/elective, and upper-division GE |
 | `lacc-cyber.html` | A.S. in Cybersecurity, LACC | 2026 Winter to 2027 Spring | 21 | 63.0 | Six-term plan |
 | `csula-cis.html` | B.S. in Computer Information Systems, Cybersecurity option, CSULA | 2027 Fall to 2029 Spring | 20 | 60.0 listed | Four-term upper-division plan; lower-division core assumed transferred |
-| `lacc.html` | A.S. in Engineering, LACC(EE) | 2027 Winter to 2028 Spring | 12 | 49.0 | Six-term plan and the site's default page |
-| `csula.html` | B.S. in Electrical Engineering, CSULA(EE) | 2028 Fall to 2030 Spring, junior and senior year | 21 | 59.0 | Four-term transfer plan |
-| `about.html` | Site description and disclaimer | n/a | n/a | n/a | Still uses legacy "BS Engineering" wording and describes only the LACC(EE) and CSULA(EE) plans |
+| `lacc-ee.html` | A.S. in Engineering, LACC(EE) | 2027 Winter to 2028 Spring | 12 | 49.0 | Six-term plan and the site's default page |
+| `csula-ee.html` | B.S. in Electrical Engineering, CSULA(EE) | 2028 Fall to 2030 Spring, junior and senior year | 21 | 59.0 | Four-term transfer plan |
+| `about.html` | Site description and disclaimer | n/a | n/a | n/a | Lists all six plans with links, the design and data notes, and the transfer disclaimer |
 
 ## Current state
 
 - All seven pages use the **USEducation** header brand and the same seven-tab navigation in the order above.
-- Every page is hand-written HTML with one stylesheet. There is no framework, build step, JavaScript, or tracking.
+- Every plan page is hand-written HTML with one stylesheet. There is no framework, build step, JavaScript, or tracking.
 - Term tabs are plain anchor links; the selected term is shown with CSS `:target`, so the site works without JavaScript.
 - Tables become stacked, labelled cards under 760 px. Dark mode follows the OS setting.
-- `index.html` redirects to `lacc.html`, so the site root opens the LACC(EE) plan.
+- `index.html` redirects to `lacc-ee.html`, so the site root opens the LACC(EE) plan.
 - The CSULA Aviation page starts at Fall 2027 and covers only upper-division years 3-4; lower-division coursework is not shown.
 - The CSULA(CIS) header summary was merged into one line: Cybersecurity option, 2027 Fall to 2029 Spring, 60.0 listed units, lower-division core assumed transferred.
-- `about.html` has not been updated for the full seven-tab site, the Aviation plan, or the current unit totals. Its page title, meta description, and footer still use the older "BS Engineering" wording.
+- `about.html` covers all six plans with their term ranges and units, and its title, meta description, and footer now use the USEducation name.
 - Five of the six plan-page footers still contain the older "BS Engineering" label; the CSULA Aviation footer uses USEducation.
 
 ## Caveats
@@ -66,11 +66,11 @@ This is a planning aid, not an official transfer or degree audit.
 | `csula-aviation.html` | CSULA Aviation Administration upper-division plan |
 | `lacc-cyber.html` | LACC Cybersecurity plan |
 | `csula-cis.html` | CSULA Computer Information Systems (Cybersecurity option) plan |
-| `lacc.html` | LACC(EE) Engineering plan and default page |
-| `csula.html` | CSULA(EE) Electrical Engineering transfer plan |
+| `lacc-ee.html` | LACC(EE) Engineering plan and default page |
+| `csula-ee.html` | CSULA(EE) Electrical Engineering transfer plan |
 | `about.html` | What the site is, data source, and disclaimer |
 | `assets/style.css` | All styling, including the mobile card layout |
-| `index.html` | Root redirect to `lacc.html` |
+| `index.html` | Root redirect to `lacc-ee.html` |
 | `LICENSE` | MIT license |
 | `.nojekyll` | Tells GitHub Pages to serve the files as-is |
 
@@ -80,7 +80,7 @@ Course codes, titles, units, offered terms, and prerequisites are transcribed fr
 
 ## Run locally
 
-Open `lacc.html` in a browser, or serve the folder:
+Open `lacc-ee.html` in a browser, or serve the folder:
 
 ```sh
 python -m http.server 8000
