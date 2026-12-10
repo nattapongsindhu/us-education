@@ -117,7 +117,11 @@ body:has(#t-2027-spring:target) .term-tabs a[href="#t-2027-spring"],
 body:has(#t-2027-summer:target) .term-tabs a[href="#t-2027-summer"],
 body:has(#t-2027-fall:target) .term-tabs a[href="#t-2027-fall"],
 body:has(#t-2028-winter:target) .term-tabs a[href="#t-2028-winter"],
-body:has(#t-2028-spring:target) .term-tabs a[href="#t-2028-spring"] {
+body:has(#t-2028-spring:target) .term-tabs a[href="#t-2028-spring"],
+body:has(#t-cs-2028-fall:target) .term-tabs a[href="#t-cs-2028-fall"],
+body:has(#t-cs-2029-spring:target) .term-tabs a[href="#t-cs-2029-spring"],
+body:has(#t-cs-2029-fall:target) .term-tabs a[href="#t-cs-2029-fall"],
+body:has(#t-cs-2030-spring:target) .term-tabs a[href="#t-cs-2030-spring"] {
   color: var(--ink);
   border-bottom-color: var(--ink);
 }
