@@ -121,7 +121,17 @@ body:has(#t-2028-spring:target) .term-tabs a[href="#t-2028-spring"],
 body:has(#t-cs-2028-fall:target) .term-tabs a[href="#t-cs-2028-fall"],
 body:has(#t-cs-2029-spring:target) .term-tabs a[href="#t-cs-2029-spring"],
 body:has(#t-cs-2029-fall:target) .term-tabs a[href="#t-cs-2029-fall"],
-body:has(#t-cs-2030-spring:target) .term-tabs a[href="#t-cs-2030-spring"] {
+body:has(#t-cs-2030-spring:target) .term-tabs a[href="#t-cs-2030-spring"],
+body:has(#t-lc-2026-winter:target) .term-tabs a[href="#t-lc-2026-winter"],
+body:has(#t-lc-2026-spring:target) .term-tabs a[href="#t-lc-2026-spring"],
+body:has(#t-lc-2026-summer:target) .term-tabs a[href="#t-lc-2026-summer"],
+body:has(#t-lc-2026-fall:target) .term-tabs a[href="#t-lc-2026-fall"],
+body:has(#t-lc-2027-winter:target) .term-tabs a[href="#t-lc-2027-winter"],
+body:has(#t-lc-2027-spring:target) .term-tabs a[href="#t-lc-2027-spring"],
+body:has(#t-ci-2027-fall:target) .term-tabs a[href="#t-ci-2027-fall"],
+body:has(#t-ci-2028-spring:target) .term-tabs a[href="#t-ci-2028-spring"],
+body:has(#t-ci-2028-fall:target) .term-tabs a[href="#t-ci-2028-fall"],
+body:has(#t-ci-2029-spring:target) .term-tabs a[href="#t-ci-2029-spring"] {
   color: var(--ink);
   border-bottom-color: var(--ink);
 }
