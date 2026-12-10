@@ -20,7 +20,7 @@ Three static pages of hand-written HTML and a single stylesheet. No framework, n
 - **Total Units 49.0.** The red italics mark courses taken from the source plan's highlighted rows.
 - Responsive: tables become stacked, labelled rows under 760 px. Dark mode follows the OS setting.
 
-## Plan
+## LACC
 
 | Term | Courses |
 | --- | --- |
