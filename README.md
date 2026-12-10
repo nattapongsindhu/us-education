@@ -17,21 +17,21 @@ The header brand is **USEducation**, and the brand link points to `lacc.html`. T
 | # | Tab | File |
 | --- | --- | --- |
 | 1 | GCC(Pilot) | `gcc-pilot.html` |
-| 2 | CSULA(AVIATION) | `asu-pilot.html` |
+| 2 | CSULA(AVIATION) | `csula-aviation.html` |
 | 3 | LACC(Cyber) | `lacc-cyber.html` |
 | 4 | CSULA(CIS) | `csula-cis.html` |
 | 5 | LACC(EE) | `lacc.html` |
 | 6 | CSULA(EE) | `csula.html` |
 | 7 | About | `about.html` |
 
-`asu-pilot.html` keeps its old ASU-era filename so existing links keep working. Its content is now the CSULA Aviation plan.
+`csula-aviation.html` is the CSULA Aviation plan page, renamed from the old ASU-era filename. The old `asu-pilot.html` path is kept as a small redirect page so existing links keep working.
 
 ## Pages
 
 | Page | Program | Coverage | Rows | Units | Current role |
 | --- | --- | --- | --- | --- | --- |
 | `gcc-pilot.html` | A.S. in Pilot Training, Glendale Community College | 2019 Fall to 2026 Spring | 22 | 88.5 | Course history, not a future plan |
-| `asu-pilot.html` | B.S. in Aviation Administration, CSULA | 2027 Fall to 2029 Spring, upper-division years 3-4 only | 20 | 60.0 listed | Four-term upper-division plan with core, concentration/elective, and upper-division GE |
+| `csula-aviation.html` | B.S. in Aviation Administration, CSULA | 2027 Fall to 2029 Spring, upper-division years 3-4 only | 20 | 60.0 listed | Four-term upper-division plan with core, concentration/elective, and upper-division GE |
 | `lacc-cyber.html` | A.S. in Cybersecurity, LACC | 2026 Winter to 2027 Spring | 21 | 63.0 | Six-term plan |
 | `csula-cis.html` | B.S. in Computer Information Systems, Cybersecurity option, CSULA | 2027 Fall to 2029 Spring | 20 | 60.0 listed | Four-term upper-division plan; lower-division core assumed transferred |
 | `lacc.html` | A.S. in Engineering, LACC | 2027 Winter to 2028 Spring | 12 | 49.0 | Six-term plan and the site's default page |
@@ -65,7 +65,8 @@ This is a planning aid, not an official transfer or degree audit.
 | File | Purpose |
 | --- | --- |
 | `gcc-pilot.html` | GCC Pilot Training course history |
-| `asu-pilot.html` | CSULA Aviation Administration upper-division plan (legacy filename) |
+| `csula-aviation.html` | CSULA Aviation Administration upper-division plan |
+| `asu-pilot.html` | Legacy path, redirects to `csula-aviation.html` |
 | `lacc-cyber.html` | LACC Cybersecurity plan |
 | `csula-cis.html` | CSULA Computer Information Systems (Cybersecurity option) plan |
 | `lacc.html` | LACC Engineering plan and default page |
