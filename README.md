@@ -24,8 +24,6 @@ The header brand is **USEducation**, and the brand link points to `lacc.html`. T
 | 6 | CSULA(EE) | `csula.html` |
 | 7 | About | `about.html` |
 
-`csula-aviation.html` is the CSULA Aviation plan page, renamed from the old ASU-era filename. The old `asu-pilot.html` path is kept as a small redirect page so existing links keep working.
-
 ## Pages
 
 | Page | Program | Coverage | Rows | Units | Current role |
@@ -45,7 +43,7 @@ The header brand is **USEducation**, and the brand link points to `lacc.html`. T
 - Term tabs are plain anchor links; the selected term is shown with CSS `:target`, so the site works without JavaScript.
 - Tables become stacked, labelled cards under 760 px. Dark mode follows the OS setting.
 - `index.html` redirects to `lacc.html`, so the site root opens the LACC Engineering plan.
-- The CSULA Aviation page is the former ASU(Pilot) tab. It now starts at Fall 2027 and covers only upper-division years 3-4; lower-division coursework is not shown.
+- The CSULA Aviation page starts at Fall 2027 and covers only upper-division years 3-4; lower-division coursework is not shown.
 - The CSULA(CIS) header summary was merged into one line: Cybersecurity option, 2027 Fall to 2029 Spring, 60.0 listed units, lower-division core assumed transferred.
 - `about.html` has not been updated for the full seven-tab site, the Aviation plan, or the current unit totals. Its page title, meta description, and footer still use the older "BS Engineering" wording.
 - Five of the six plan-page footers still contain the older "BS Engineering" label; the CSULA Aviation footer uses USEducation.
@@ -66,7 +64,6 @@ This is a planning aid, not an official transfer or degree audit.
 | --- | --- |
 | `gcc-pilot.html` | GCC Pilot Training course history |
 | `csula-aviation.html` | CSULA Aviation Administration upper-division plan |
-| `asu-pilot.html` | Legacy path, redirects to `csula-aviation.html` |
 | `lacc-cyber.html` | LACC Cybersecurity plan |
 | `csula-cis.html` | CSULA Computer Information Systems (Cybersecurity option) plan |
 | `lacc.html` | LACC Engineering plan and default page |
