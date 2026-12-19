@@ -12,7 +12,7 @@ A static, black-and-white course-plan site for Los Angeles City College (LACC), 
 
 ## Tabs
 
-The header brand is **USEducation**, and the brand link points to `lacc-cyber.html#t-lc-2027-winter`. The current navigation order is:
+The header brand is **USEducation**, and the brand link points to [LACC(Cyber) 2027 Winter](lacc-cyber.html#t-lc-2027-winter). The current navigation order is:
 
 | # | Tab | File |
 | --- | --- | --- |
@@ -35,7 +35,7 @@ The header brand is **USEducation**, and the brand link points to `lacc-cyber.ht
 | `csula-aviation.html` | B.S. in Aviation Administration, CSULA | 2027 Fall to 2029 Spring, upper-division years 3-4 only | 20 | 60.0 listed | Four-term upper-division plan with core, concentration/elective, and upper-division GE |
 | `lacc-cyber.html` | A.S. in Cybersecurity, LACC | 2026 Winter to 2027 Spring | 23 | 71.0 | Six-term plan; added 2027 Winter CS 116 (3.0) and 2027 Spring MATH 261S (5.0) while retaining the original classes |
 | `csula-cis.html` | B.S. in Computer Information Systems, Cybersecurity option, CSULA | 2027 Fall to 2029 Spring | 20 | 60.0 listed | Four-term upper-division plan; lower-division core assumed transferred |
-| `lacc-ee.html` | A.S. in Engineering, LACC(EE) | 2027 Winter to 2028 Spring | 12 | 49.0 | Six-term plan |
+| `lacc-ee.html` | A.S. in Engineering, LACC(EE) | 2027 Winter to 2028 Spring | 12 | 46.0 | Six-term plan |
 | `csula-ee.html` | B.S. in Electrical Engineering, CSULA(EE) | 2028 Fall to 2030 Spring, junior and senior year | 21 | 59.0 | Four-term transfer plan |
 | `omscs.html` | M.S. in Computer Science, Georgia Tech (OMSCS) | 2027 Fall to 2029 Summer, Machine Learning specialization | 10 | 30.0 | Six-term sample sequence |
 | `oms-cyber.html` | M.S. in Cybersecurity, Georgia Tech (OMS Cybersecurity) | 2027 Fall to 2029 Summer, Information Security track | 10 | 32.0 | Six-term sample sequence |
@@ -48,7 +48,7 @@ The header brand is **USEducation**, and the brand link points to `lacc-cyber.ht
 - Every plan page is hand-written HTML with one stylesheet. There is no framework, build step, or tracking, and no JavaScript in the plan pages. The only script on the site is the one-line hash-preserving redirect in the legacy `asu-pilot.html` page.
 - Term tabs are plain anchor links; the selected term is shown with CSS `:target`, so the site works without JavaScript.
 - Tables become stacked, labelled cards under 760 px. Dark mode follows the OS setting.
-- `index.html` redirects to `lacc-cyber.html#t-lc-2027-winter`, so the site root opens the LACC(Cyber) 2027 Winter term.
+- `index.html` redirects to [LACC(Cyber) 2027 Winter](lacc-cyber.html#t-lc-2027-winter), so the site root opens that term.
 - The CSULA Aviation page starts at Fall 2027 and covers only upper-division years 3-4; lower-division coursework is not shown.
 - The CSULA(CIS) header summary was merged into one line: Cybersecurity option, 2027 Fall to 2029 Spring, 60.0 listed units, lower-division core assumed transferred.
 - `about.html` covers all nine plans with their term ranges and units, and its title and meta description use the site name.
@@ -73,7 +73,7 @@ This is a planning aid, not an official transfer or degree audit.
 | `csula-aviation.html` | CSULA Aviation Administration upper-division plan |
 | `lacc-cyber.html` | LACC Cybersecurity plan |
 | `csula-cis.html` | CSULA Computer Information Systems (Cybersecurity option) plan |
-| `lacc-ee.html` | LACC(EE) Engineering plan and default page |
+| `lacc-ee.html` | LACC(EE) Engineering plan |
 | `csula-ee.html` | CSULA(EE) Electrical Engineering transfer plan |
 | `omscs.html` | Georgia Tech OMSCS sample sequence, Machine Learning specialization |
 | `oms-cyber.html` | Georgia Tech OMS Cybersecurity sample sequence, Information Security track |
@@ -81,7 +81,7 @@ This is a planning aid, not an official transfer or degree audit.
 | `asu-pilot.html` | Legacy fixed-destination redirect to `csula-aviation.html` |
 | `about.html` | What the site is, data source, and disclaimer |
 | `assets/style.css` | All styling, including the mobile card layout |
-| `index.html` | Root redirect to `lacc-ee.html` |
+| `index.html` | Root redirect to `lacc-cyber.html#t-lc-2027-winter` |
 | `LICENSE` | MIT license |
 | `.nojekyll` | Tells GitHub Pages to serve the files as-is |
 
