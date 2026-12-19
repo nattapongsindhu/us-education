@@ -35,7 +35,7 @@ The header brand is **USEducation**, and the brand link points to [LACC(Cyber) 2
 | `csula-aviation.html` | B.S. in Aviation Administration, CSULA | 2027 Fall to 2029 Spring, upper-division years 3-4 only | 20 | 60.0 listed | Four-term upper-division plan with core, concentration/elective, and upper-division GE |
 | `lacc-cyber.html` | A.S. in Cybersecurity, LACC | 2026 Winter to 2027 Spring | 23 | 71.0 | Six-term plan; added 2027 Winter CS 116 (3.0) and 2027 Spring MATH 261S (5.0) while retaining the original classes |
 | `csula-cis.html` | B.S. in Computer Information Systems, Cybersecurity option, CSULA | 2027 Fall to 2029 Spring | 20 | 60.0 listed | Four-term upper-division plan; lower-division core assumed transferred |
-| `lacc-ee.html` | A.S. in Engineering, LACC(EE) | 2027 Winter to 2028 Spring | 12 | 46.0 | Six-term plan |
+| `lacc-ee.html` | A.S. in Engineering, LACC(EE) | 2027 Winter to 2028 Summer | 14 | 52.0 | Seven-term plan |
 | `csula-ee.html` | B.S. in Electrical Engineering, CSULA(EE) | 2028 Fall to 2030 Spring, junior and senior year | 21 | 59.0 | Four-term transfer plan |
 | `omscs.html` | M.S. in Computer Science, Georgia Tech (OMSCS) | 2027 Fall to 2029 Summer, Machine Learning specialization | 10 | 30.0 | Six-term sample sequence |
 | `oms-cyber.html` | M.S. in Cybersecurity, Georgia Tech (OMS Cybersecurity) | 2027 Fall to 2029 Summer, Information Security track | 10 | 32.0 | Six-term sample sequence |
