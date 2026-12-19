@@ -2,7 +2,7 @@
 
 A static, black-and-white course-plan site for Los Angeles City College (LACC), Glendale Community College (GCC), California State University, Los Angeles (CSULA), and the Georgia Tech online master's programs (OMSCS, OMS Cybersecurity, OMS Analytics).
 
-**Live site:** [LACC(Cyber) 2027 Winter](https://nattapongsindhu.github.io/us-education/lacc-cyber.html#t-lc-2027-winter)
+**Live Website:** https://nattapongsindhu.github.io/us-education
 
 ![HTML](https://img.shields.io/badge/HTML-handwritten-000000?style=flat-square)
 ![CSS](https://img.shields.io/badge/CSS-one%20stylesheet-000000?style=flat-square)
