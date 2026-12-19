@@ -33,9 +33,9 @@ The header brand is **USEducation**, and the brand link points to `lacc-cyber.ht
 | --- | --- | --- | --- | --- | --- |
 | `gcc-pilot.html` | A.S. in Pilot Training, Glendale Community College | 2019 Fall to 2027 Fall | 21 | 75.5 | Course history, not a future plan |
 | `csula-aviation.html` | B.S. in Aviation Administration, CSULA | 2027 Fall to 2029 Spring, upper-division years 3-4 only | 20 | 60.0 listed | Four-term upper-division plan with core, concentration/elective, and upper-division GE |
-| `lacc-cyber.html` | A.S. in Cybersecurity, LACC | 2026 Winter to 2027 Spring | 21 | 63.0 | Six-term plan |
+| `lacc-cyber.html` | A.S. in Cybersecurity, LACC | 2026 Winter to 2027 Spring | 16 | 50.0 | Six-term plan; 2027 Winter CS 116 (3.0), 2027 Spring MATH 261S (5.0) |
 | `csula-cis.html` | B.S. in Computer Information Systems, Cybersecurity option, CSULA | 2027 Fall to 2029 Spring | 20 | 60.0 listed | Four-term upper-division plan; lower-division core assumed transferred |
-| `lacc-ee.html` | A.S. in Engineering, LACC(EE) | 2027 Winter to 2028 Spring | 12 | 49.0 | Six-term plan and the site's default page |
+| `lacc-ee.html` | A.S. in Engineering, LACC(EE) | 2027 Winter to 2028 Spring | 12 | 49.0 | Six-term plan |
 | `csula-ee.html` | B.S. in Electrical Engineering, CSULA(EE) | 2028 Fall to 2030 Spring, junior and senior year | 21 | 59.0 | Four-term transfer plan |
 | `omscs.html` | M.S. in Computer Science, Georgia Tech (OMSCS) | 2027 Fall to 2029 Summer, Machine Learning specialization | 10 | 30.0 | Six-term sample sequence |
 | `oms-cyber.html` | M.S. in Cybersecurity, Georgia Tech (OMS Cybersecurity) | 2027 Fall to 2029 Summer, Information Security track | 10 | 32.0 | Six-term sample sequence |
@@ -48,7 +48,7 @@ The header brand is **USEducation**, and the brand link points to `lacc-cyber.ht
 - Every plan page is hand-written HTML with one stylesheet. There is no framework, build step, or tracking, and no JavaScript in the plan pages. The only script on the site is the one-line hash-preserving redirect in the legacy `asu-pilot.html` page.
 - Term tabs are plain anchor links; the selected term is shown with CSS `:target`, so the site works without JavaScript.
 - Tables become stacked, labelled cards under 760 px. Dark mode follows the OS setting.
-- `index.html` redirects to `lacc-ee.html`, so the site root opens the LACC(EE) plan.
+- `index.html` redirects to `lacc-cyber.html#t-lc-2027-winter`, so the site root opens the LACC(Cyber) 2027 Winter term.
 - The CSULA Aviation page starts at Fall 2027 and covers only upper-division years 3-4; lower-division coursework is not shown.
 - The CSULA(CIS) header summary was merged into one line: Cybersecurity option, 2027 Fall to 2029 Spring, 60.0 listed units, lower-division core assumed transferred.
 - `about.html` covers all nine plans with their term ranges and units, and its title and meta description use the site name.
